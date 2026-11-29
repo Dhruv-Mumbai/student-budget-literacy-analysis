@@ -25,7 +25,7 @@ An empirical field study and quantitative data audit evaluating awareness versus
 | **Computer Science (`B.Sc CS`)** | 20 | **45.0%** (9/20) | **5.0%** (1/20) | **3.15 ± 1.84** | Social Media Reels (65%) & Family Discussions (30%) |
 | **Total / Overall** | **40** | **67.5%** (27/40) | **25.0%** (10/40) | **4.80 ± 2.63** | Mixed Formal & Informal Channels |
 
-[budget_literacy_stream_comparison.png]
+<img src="budget_literacy_stream_comparison.png" alt="Student Budget Literacy Stream Comparison" width="750" />
 
 ### Overall Comprehension Distribution (Appendix A)
 
